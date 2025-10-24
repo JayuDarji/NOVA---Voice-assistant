@@ -1,0 +1,111 @@
+@import url('https://fonts.googleapis.com/css2?family=Share+Tech+Mono&display=swap');
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  font-family: 'Share Tech Mono', monospace;
+  background: #000;
+  color: #00ff00;
+  overflow: hidden;
+}
+
+#matrix {
+  position: fixed;
+  z-index: -1;
+  top: 0; left: 0;
+  width: 100vw;
+  height: 100vh;
+  background: black;
+}
+
+.container {
+  display: none;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 20px;
+  height: 100vh;
+}
+
+h1 {
+  font-size: 24px;
+  margin-bottom: 10px;
+  text-shadow: 0 0 10px #00ff00;
+}
+
+canvas#waveform {
+  width: 300px; height: 100px;
+  background: rgba(0, 255, 0, 0.05);
+  border-radius: 10px;
+  margin: 20px 0;
+  box-shadow: 0 0 10px #00ff00;
+}
+
+.mic-button {
+  background: transparent;
+  border: 2px solid #00ff00;
+  border-radius: 50%;
+  width: 70px; height: 70px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  margin: 10px;
+  box-shadow: 0 0 12px #00ff00;
+}
+
+.mic-button img {
+  width: 40px; height: 40px;
+  filter: invert(78%) sepia(95%) saturate(247%) hue-rotate(75deg) brightness(103%) contrast(112%);
+}
+
+.output {
+  background: rgba(0, 0, 0, 0.85);
+  color: #00ff00;
+  border: 2px solid #00ff00;
+  padding: 20px;
+  width: 90%;
+  max-width: 700px;
+  height: 200px;
+  overflow-y: auto;
+  white-space: pre-wrap;
+  box-shadow: 0 0 15px #00ff00;
+  font-size: 14px;
+  margin-top: 15px;
+}
+
+.blinker {
+  animation: blink 1s step-start infinite;
+}
+
+@keyframes blink {
+  50% { opacity: 0; }
+}
+
+button.toggle {
+  margin-top: 15px;
+  padding: 8px 16px;
+  background: transparent;
+  border: 2px solid #00ff00;
+  color: #00ff00;
+  font-family: inherit;
+  font-size: 14px;
+  cursor: pointer;
+  box-shadow: 0 0 10px #00ff00;
+}
+
+button.toggle:hover {
+  background: #001900;
+}
+
+#boot {
+  width: 100%;
+  height: 100vh;
+  background: black;
+  color: #00ff00;
+  font-family: 'Share Tech Mono', monospace;
+  padding: 20px;
+  white-space: pre-wrap;
+  overflow: auto;
+}
